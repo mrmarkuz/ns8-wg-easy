@@ -1223,12 +1223,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/icon-helpers@npm:^10.37.0, @carbon/icon-helpers@npm:^10.85.0":
+"@carbon/icon-helpers@npm:^10.37.0":
   version: 10.85.0
   resolution: "@carbon/icon-helpers@npm:10.85.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
   checksum: 10c0/108480acde5ff6a52441185b4fdebf637fe5a4068653d6d70ce0eb9c760304e431debc0459109da2e3746a3bf0d81552f2d32734ea6f914a9f6e1ec439f469be
+  languageName: node
+  linkType: hard
+
+"@carbon/icon-helpers@npm:^10.87.0":
+  version: 10.87.0
+  resolution: "@carbon/icon-helpers@npm:10.87.0"
+  dependencies:
+    "@ibm/telemetry-js": "npm:^1.5.0"
+  checksum: 10c0/265a324767f669bcdf9974fc9a5051aa67170b845d81b57dc5d15d0c5618457ab259474f0399b9b288ef21b68f8b4190776208d9fa3ac7c2ab16f2d5d2cc84fa
   languageName: node
   linkType: hard
 
@@ -1242,12 +1251,12 @@ __metadata:
   linkType: hard
 
 "@carbon/icons-vue@npm:^10.37.0":
-  version: 10.141.0
-  resolution: "@carbon/icons-vue@npm:10.141.0"
+  version: 10.143.0
+  resolution: "@carbon/icons-vue@npm:10.143.0"
   dependencies:
-    "@carbon/icon-helpers": "npm:^10.85.0"
+    "@carbon/icon-helpers": "npm:^10.87.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10c0/713135879ef983fe15473c2b899edd9b4543bfd008a42e898c914f58d7a1b000b9ca147f06f9763b5f3c39c19cf7b7796c123d90d5fafe2d8c4a99f2162f591a
+  checksum: 10c0/6a0647d20e17843511aba3b391121fd1c19c1b6d984d69e40b3068eac9fb2f13ddd3f7777156a26c363eb3caa72e06362c8eb9843e91862ad6e68d9c99987f2b
   languageName: node
   linkType: hard
 
